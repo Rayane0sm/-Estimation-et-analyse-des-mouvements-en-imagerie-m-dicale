@@ -1,0 +1,5 @@
+L’imagerie médicale joue un rôle essentiel dans le traitement des tumeurs, où l’objectif est de détruire les cellules cancéreuses tout en préservant les tissus sains. Des techniques comme la thermothérapie, qui chauffe la tumeur de manière ciblée, nécessitent une grande précision. Cependant, les mouvements physiologiques, notamment liés à la respiration, compliquent ce ciblage.
+
+Pour y remédier, il est indispensable de développer des systèmes capables d’estimer et de corriger les mouvements en temps réel. L’association du traitement d’images IRM et de méthodes d’intelligence artificielle permet d’analyser ces déplacements et d’ajuster dynamiquement les outils thérapeutiques.
+
+Ce projet s’appuie sur des méthodes mathématiques, de traitement d’images et d’apprentissage automatique afin de caractériser et corriger les mouvements organiques. L’objectif est d’améliorer la précision des traitements guidés par imagerie (radiothérapie, thermothérapie), en offrant de nouvelles perspectives pour la lutte contre les cancers des organes.
